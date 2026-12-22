@@ -41,6 +41,7 @@ export default function RootLayout({
             Report an issue
           </a>
         </footer>
+        <script src="/mission-control.js" defer></script>
       </body>
     </html>
   );
