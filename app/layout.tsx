@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { MessageSquareWarning } from "lucide-react";
 import { SiteNav } from "@/components/SiteNav";
 import "./globals.css";
 
@@ -31,6 +32,15 @@ export default function RootLayout({
       <body>
         <SiteNav />
         {children}
+        <footer className="siteFooter">
+          <a
+            href="https://rupayon-mission-control.rupayon123.chatgpt.site/report?project=resume-assistant&source=web"
+            referrerPolicy="no-referrer"
+          >
+            <MessageSquareWarning size={16} aria-hidden="true" />
+            Report an issue
+          </a>
+        </footer>
       </body>
     </html>
   );
