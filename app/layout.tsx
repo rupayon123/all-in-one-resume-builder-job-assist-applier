@@ -38,7 +38,7 @@ export default function RootLayout({
             referrerPolicy="no-referrer"
           >
             <MessageSquareWarning size={16} aria-hidden="true" />
-            Report an issue
+            Submit a ticket
           </a>
         </footer>
         <script src="/mission-control.js" defer></script>
