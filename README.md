@@ -57,6 +57,10 @@ AI_PROVIDER=deepseek
 
 No secrets should be committed. Production secrets belong in Vercel project settings.
 
+## Anonymous website statistics
+
+Rupayon’s Mission Control counts document loads and ticket form opens on the website. It stores totals by website in five-minute intervals for 30 days. These counters use no cookies or visitor profiles and exclude personal identifiers, page URLs, résumé data and form contents. The website skips counting when Global Privacy Control or Do Not Track is enabled. The Job Saver extension does not send these counts. Submitting a ticket is a separate action that sends the report and any attachments you choose to include.
+
 ## Chrome Extension
 
 The unpacked Chrome extension lives in `extension/`.

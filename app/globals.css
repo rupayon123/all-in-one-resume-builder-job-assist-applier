@@ -268,6 +268,28 @@ a {
   text-underline-offset: 3px;
 }
 
+.trafficNotice {
+  max-width: 68ch;
+  color: var(--muted-strong);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.trafficNotice summary {
+  width: fit-content;
+  padding: 12px 0;
+  cursor: pointer;
+}
+
+.trafficNotice summary:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+
+.trafficNotice p {
+  margin: 0 0 8px;
+}
+
 .themeToggle {
   min-height: 36px;
   gap: 2px;

@@ -40,6 +40,20 @@ export default function RootLayout({
             <MessageSquareWarning size={16} aria-hidden="true" />
             Submit a ticket
           </a>
+          <details className="trafficNotice">
+            <summary>Anonymous website statistics</summary>
+            <p>
+              Rupayon’s Mission Control counts page loads and ticket form opens
+              on this website. It keeps five-minute totals for 30 days. The
+              counters use no cookies and exclude personal identifiers, page
+              URLs, résumés and form contents.
+            </p>
+            <p>
+              We skip these counts when your browser signals Global Privacy
+              Control or Do Not Track. The Job Saver extension does not send
+              these counts.
+            </p>
+          </details>
         </footer>
         <script src="/mission-control.js" defer></script>
       </body>
